@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { Navbar } from "../components/Navbar";
 
 export const metadata: Metadata = {
   title: "Order & Inventory Management System",
@@ -14,7 +15,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <main>{children}</main>
+        <div className="app-shell">
+          <Navbar />
+          <main className="main-content">{children}</main>
+        </div>
       </body>
     </html>
   );
